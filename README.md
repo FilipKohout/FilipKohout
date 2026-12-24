@@ -1,2 +1,2 @@
-![Moje staty](./profile/stats.svg)
-![Top jazyky](./profile/top-langs.svg)
+![Stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
